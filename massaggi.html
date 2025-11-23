@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Massaggi — zerounoPUROEQUILIBRIO</title>
+
+    <!-- styles -->
+    <link rel="stylesheet" href="assets/css/cssColor.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo" id="site-logo"
+          >zerounoPUROEQUILIBRIO</a
+        >
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          aria-label="Apri menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+
+        <nav id="main-nav" class="nav" aria-hidden="true">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="index.html">Home</a></li>
+            <li class="nav__item">
+              <a href="chinesiologia.html">Chinesiologia</a>
+            </li>
+            <li class="nav__item"><a href="chiSono.html">Chi sono</a></li>
+            <li class="nav__item"><a href="contatti.html">Eventi</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="massaggi" class="page-massaggi">
+      <!-- intro -->
+      <section class="page-intro">
+        <div class="container">
+          <h1 class="page-title">Massaggi</h1>
+          <p class="page-subtitle">12 tipi di massaggi per il tuo benessere</p>
+        </div>
+      </section>
+
+      <!-- grid dei massaggi (12 card) -->
+      <section class="massaggi-list">
+        <div class="container massaggi-grid">
+          <!-- 12 sotto-blocchi linkabili (placeholder href) -->
+          <a
+            class="massaggio-card"
+            href="#massaggio-anticellulite"
+            aria-label="Apri dettagli Massaggio anticellulite"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio anticellulite</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-bamboo"
+            aria-label="Apri dettagli Massaggio bamboo"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio bamboo</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-circolatorio"
+            aria-label="Apri dettagli Massaggio circolatorio"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio circolatorio</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-svedese"
+            aria-label="Apri dettagli Massaggio svedese"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio svedese</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-coppettazione"
+            aria-label="Apri dettagli Massaggio coppettazione"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio coppettazione</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-decontratturante"
+            aria-label="Apri dettagli Massaggio decontratturante"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio decontratturante</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-gravidanza"
+            aria-label="Apri dettagli Massaggio gravidanza"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio gravidanza</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-linfodrenante"
+            aria-label="Apri dettagli Massaggio linfodrenante"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio linfodrenante</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-maori"
+            aria-label="Apri dettagli Massaggio maori"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio maori</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-sedia-ergonomica"
+            aria-label="Apri dettagli Massaggio sedia ergonomica"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio sedia ergonomica</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-sportivo"
+            aria-label="Apri dettagli Massaggio sportivo"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio sportivo</h3>
+          </a>
+
+          <a
+            class="massaggio-card"
+            href="#massaggio-thai"
+            aria-label="Apri dettagli Massaggio thai"
+          >
+            <div class="massaggio-photo" aria-hidden="true"></div>
+            <h3 class="massaggio-title">Massaggio thai</h3>
+          </a>
+        </div>
+      </section>
+
+      <!-- dettaglio Massaggio Anticellulite -->
+      <section id="massaggio-anticellulite" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio Anticellulite</h2>
+
+          <p>
+            Oggi vorrei parlarti di uno dei nostri trattamenti più richiesti: il
+            massaggio anticellulite. Se stai cercando un trattamento che possa
+            aiutarti a migliorare l'aspetto della pelle, favorire il drenaggio
+            dei liquidi e stimolare la circolazione, questo massaggio è proprio
+            ciò di cui hai bisogno.
+          </p>
+
+          <p>
+            <strong>Cos'è il massaggio anticellulite?</strong> Si tratta di un
+            trattamento mirato che utilizza tecniche specifiche per agire sulla
+            pelle e sui tessuti sottostanti. Il massaggio aiuta a combattere la
+            cellulite, quel fastidioso inestetismo che spesso si forma su cosce,
+            fianchi, pancia e glutei. Attraverso movimenti intensi, ma
+            piacevoli, come impastamenti, sfioramenti e frizioni, lavoriamo per
+            riattivare la circolazione sanguigna e linfatica, ridurre la
+            ritenzione idrica e migliorare la compattezza della pelle.
+          </p>
+
+          <p>
+            <strong>Come funziona?</strong> Il massaggio anticellulite stimola
+            la microcircolazione, favorendo l’eliminazione delle tossine e dei
+            liquidi in eccesso, riducendo l’infiammazione e migliorando il tono
+            muscolare. La combinazione di manovre di frizione e pressioni mirate
+            aiuta a "rompere" le cellule di grasso accumulate sotto la pelle,
+            riducendo visibilmente la buccia d'arancia e rendendo la pelle più
+            liscia e tonica.
+          </p>
+
+          <p>
+            <strong>Perché provarlo?</strong> Immagina di rilassarti in una
+            stanza accogliente, mentre un nostro esperto massaggiatore lavora su
+            di te per tonificare il corpo e donarti una pelle più liscia e
+            uniforme. Non solo il massaggio anticellulite è efficace nel
+            migliorare l’aspetto della pelle, ma ha anche un effetto molto
+            rilassante, riducendo lo stress e favorendo il benessere generale.
+            Se sei alla ricerca di un trattamento che ti faccia sentire bene,
+            sia dentro che fuori, il massaggio anticellulite è perfetto per te.
+            Non si tratta solo di un rimedio estetico, ma anche di un vero e
+            proprio trattamento di bellezza che lavora su corpo e mente.
+          </p>
+
+          <p><strong>Benefici principali:</strong></p>
+          <ul>
+            <li>Riduzione della cellulite visibile</li>
+            <li>Tonificazione della pelle e dei tessuti</li>
+            <li>Stimolazione del drenaggio linfatico e della circolazione</li>
+            <li>Rilassamento e miglioramento del benessere generale</li>
+          </ul>
+
+          <p>
+            <strong>Quando è il momento ideale?</strong> Non c'è momento
+            migliore di adesso per provare questo trattamento. Che tu stia
+            cercando di combattere la cellulite in modo naturale o semplicemente
+            desideri un po' di coccole extra durante il tuo soggiorno, questo
+            massaggio ti farà sentire più tonico, più leggero e, perché no, più
+            sicuro di te. Se sei pronto a concederti una pausa di benessere,
+            prenota subito il tuo massaggio anticellulite. Sarà un'esperienza
+            rigenerante che ti lascerà senza parole!
+          </p>
+        </div>
+      </section>
+
+      <!-- dettaglio Massaggio Bamboo -->
+      <section id="massaggio-bamboo" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio Bamboo</h2>
+
+          <p>
+            Oggi vorrei parlarti di un massaggio davvero speciale che offre
+            un’esperienza unica e rigenerante: il massaggio al bamboo. Se stai
+            cercando un trattamento che combini relax profondo, energia e
+            benefici per il corpo, questo è il trattamento che fa per te!
+          </p>
+
+          <p>
+            <strong>Cos'è il massaggio al bamboo?</strong> Il massaggio al
+            bamboo è una tecnica che utilizza canne di bamboo di diverse
+            dimensioni per lavorare sulla muscolatura. Queste canne, maneggiate
+            con maestria, vengono applicate sul corpo per eseguire manovre di
+            pressione e scivolamenti, simulando una sorta di "percussione
+            naturale" che stimola la circolazione sanguigna, tonifica i muscoli
+            e migliora l'elasticità della pelle.
+          </p>
+
+          <p>
+            <strong>Come funziona?</strong> Il bamboo viene utilizzato in vari
+            modi: può essere fatto rotolare delicatamente sulla pelle, oppure
+            applicato con una leggera pressione per sciogliere le tensioni
+            muscolari più profonde. L’energia del bamboo, un materiale naturale
+            e sostenibile, agisce in armonia con il corpo per favorire il
+            rilassamento e il recupero muscolare. Questo massaggio è
+            particolarmente indicato per chi ha bisogno di stimolare la
+            circolazione, alleviare contratture e tensioni, ma anche per chi
+            cerca un trattamento tonificante che rinvigorisca l'energia del
+            corpo.
+          </p>
+
+          <p>
+            <strong>Perché provarlo?</strong> Immagina di essere avvolto in
+            un’atmosfera rilassante e accogliente, dove il profumo degli oli
+            essenziali ti avvolge mentre il bamboo scivola sulla pelle,
+            sciogliendo ogni tensione e regalando al corpo un senso di
+            leggerezza e armonia. Il massaggio al bamboo è perfetto per chi
+            cerca un’esperienza unica, che vada oltre il semplice relax e lavori
+            anche su muscoli e circolazione.
+          </p>
+
+          <p><strong>Benefici principali:</strong></p>
+          <ul>
+            <li>
+              Rilassamento profondo: Le manovre di bamboo alleviano le tensioni
+              e lo stress accumulato.
+            </li>
+            <li>
+              Stimolazione della circolazione: Le tecniche di pressione e
+              rotazione favoriscono il flusso sanguigno e linfatico.
+            </li>
+            <li>
+              Tonificazione della pelle e dei muscoli: Il bamboo aiuta a
+              migliorare il tono muscolare e l’elasticità della pelle.
+            </li>
+            <li>
+              Effetto drenante: Ottimo per chi soffre di ritenzione idrica o
+              gonfiore, aiuta a migliorare la circolazione linfatica.
+            </li>
+            <li>
+              Stimolo energetico: Grazie alla sua connessione con la natura, il
+              bamboo porta una sensazione di vitalità e benessere.
+            </li>
+          </ul>
+
+          <p>
+            <strong>Quando è il momento ideale?</strong> Il massaggio al bamboo
+            è perfetto in qualsiasi momento del tuo soggiorno: dopo una lunga
+            giornata di lavoro o di attività fisica, per ritrovare energia e
+            sollievo; oppure, se desideri una pausa di benessere profondo, per
+            liberarti dallo stress e dalle tensioni quotidiane. L’uso delle
+            canne di bamboo è un'esperienza rilassante, ma allo stesso tempo
+            energizzante, ideale per chi desidera un trattamento che lavori in
+            profondità, senza tralasciare il piacere di un’esperienza sensoriale
+            unica. Se sei pronto a scoprire il potere naturale del bamboo e a
+            sentirti rigenerato, prenota subito il tuo massaggio. Lasciati
+            coccolare dalla natura e senti la differenza!
+          </p>
+        </div>
+      </section>
+
+      <!-- dettaglio Massaggio Circolatorio -->
+      <section id="massaggio-circolatorio" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio Circolatorio</h2>
+
+          <p>
+            Certo, il massaggio circolatorio è un trattamento davvero benefico
+            per il corpo e la mente! Ecco come potrei spiegarti questo massaggio
+            se fossi un cliente in un hotel: Benvenuto nel nostro centro
+            benessere! Se stai cercando un trattamento che aiuti a rivitalizzare
+            il tuo corpo e a migliorare il benessere generale, ti consiglio
+            vivamente di provare il nostro massaggio circolatorio. È una tecnica
+            pensata per stimolare la circolazione sanguigna e linfatica,
+            alleviare la sensazione di gambe pesanti e migliorare il flusso
+            energetico.
+          </p>
+
+          <p>
+            <strong>Cos'è il massaggio circolatorio?</strong> Il massaggio
+            circolatorio è un trattamento mirato a stimolare il sistema
+            circolatorio, utilizzando manovre specifiche che favoriscono la
+            circolazione sanguigna e il drenaggio linfatico. Con movimenti
+            decisi, ma piacevoli, il massaggiatore lavora sulla pelle e sui
+            tessuti più profondi per aiutare a sciogliere la tensione, ridurre
+            la ritenzione idrica e migliorare l'ossigenazione dei muscoli. Le
+            manovre di frizione, impastamento e pressione sono eseguite in modo
+            da facilitare il flusso del sangue e dei liquidi nel corpo,
+            stimolando anche la purificazione naturale del sistema.
+          </p>
+
+          <p>
+            <strong>Come funziona?</strong> Durante il trattamento, il
+            massaggiatore esegue movimenti mirati, in particolare su gambe,
+            braccia, addome e schiena, per stimolare il flusso sanguigno e
+            linfatico. L’uso di oli essenziali specifici, come quelli a base di
+            arnica o menta, può potenziare ulteriormente l'effetto stimolante e
+            tonificante. I movimenti sono generalmente più veloci e energici
+            rispetto ad altri tipi di massaggio, con una pressione che va a
+            stimolare la circolazione e favorire il drenaggio dei liquidi in
+            eccesso.
+          </p>
+
+          <p>
+            <strong>Perché provarlo?</strong> Immagina di sentirti più leggero,
+            più energico e con una sensazione di benessere che ti avvolge
+            completamente. Se soffri di gambe pesanti, ristagni di liquidi o se
+            semplicemente desideri stimolare il corpo in modo naturale, il
+            massaggio circolatorio è un trattamento perfetto per te. Inoltre, è
+            ideale per chi ha uno stile di vita sedentario o per chi trascorre
+            molte ore in piedi, perché aiuta a prevenire e alleviare la
+            sensazione di fatica muscolare.
+          </p>
+
+          <p><strong>Benefici principali:</strong></p>
+          <ul>
+            <li>Miglioramento della circolazione sanguigna e linfatica</li>
+            <li>Allevia la sensazione di gambe pesanti</li>
+            <li>Tonificazione della pelle e dei muscoli</li>
+            <li>Energizzante e rigenerante</li>
+            <li>Prevenzione delle problematiche circolatorie</li>
+          </ul>
+
+          <p>
+            <strong>Quando è il momento ideale?</strong> Il massaggio
+            circolatorio è perfetto in qualsiasi momento della giornata, ma è
+            particolarmente indicato alla fine di una lunga giornata, quando ti
+            senti affaticato e hai bisogno di rinnovare la tua energia. Se sei
+            pronto a sentirti più leggero, più tonico e a riscoprire il piacere
+            di un corpo sano e ben funzionante, prenota subito il massaggio
+            circolatorio. Ti garantisco che dopo il trattamento ti sentirai come
+            nuovo!
+          </p>
+        </div>
+      </section>
+
+      <!-- dettaglio Massaggio Svedese -->
+      <section id="massaggio-svedese" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio Svedese</h2>
+
+          <p>
+            Benvenuto nel nostro centro benessere! Oggi voglio consigliarti uno
+            dei nostri trattamenti più richiesti e apprezzati: il massaggio
+            svedese. Se stai cercando un’esperienza che ti aiuti a distenderti,
+            alleviare lo stress e regalarti un profondo senso di benessere,
+            questo è il massaggio ideale per te!
+          </p>
+
+          <p>
+            <strong>Cos'è il massaggio svedese?</strong> Il massaggio svedese è
+            una delle tecniche di massaggio più classiche e tradizionali, nota
+            per il suo effetto rilassante e rigenerante. Si basa su una serie di
+            movimenti fluidi e ritmici che agiscono sulla pelle e sui muscoli,
+            combinando sfioramenti delicati, impastamenti, frizioni e
+            picchiettamenti. L’obiettivo è stimolare la circolazione sanguigna e
+            linfatica, migliorare la mobilità dei muscoli e alleviare la
+            tensione accumulata.
+          </p>
+
+          <p>
+            <strong>Come funziona?</strong> Durante il trattamento, il
+            massaggiatore utilizza oli essenziali che favoriscono il
+            rilassamento e scivolano dolcemente sulla pelle, mentre esegue
+            manovre come sfioramenti leggeri, impastamenti, pressioni e
+            frizioni. Ogni movimento è pensato per stimolare i muscoli,
+            rilassare i punti di tensione e migliorare la circolazione
+            sanguigna. Il ritmo del massaggio è lento e profondo, per permettere
+            al corpo di rilassarsi completamente.
+          </p>
+
+          <p>
+            <strong>Perché provarlo?</strong> Il massaggio svedese è l’ideale se
+            stai cercando di ridurre lo stress, migliorare la circolazione e
+            ottenere un profondo rilassamento muscolare. Immagina di essere
+            accoglientemente disteso, mentre ogni tensione si scioglie sotto le
+            mani esperte del nostro massaggiatore, e il tuo corpo inizia a
+            sentirsi più leggero e libero. È il trattamento perfetto per chi
+            desidera staccare dalla routine quotidiana e prendersi cura di sé in
+            modo completo.
+          </p>
+
+          <p><strong>Benefici principali:</strong></p>
+          <ul>
+            <li>Rilassamento profondo</li>
+            <li>Miglioramento della circolazione</li>
+            <li>Allevia tensioni muscolari</li>
+            <li>Aumento della flessibilità</li>
+            <li>Senso di benessere generale</li>
+          </ul>
+
+          <p>
+            <strong>Quando è il momento ideale?</strong> Il massaggio svedese è
+            perfetto in qualsiasi momento della tua giornata, ma è
+            particolarmente indicato se ti senti stressato, affaticato o se
+            desideri semplicemente concederti un po’ di tempo per te stesso.
+            Dopo una giornata intensa di lavoro o di attività fisica, il
+            massaggio svedese è perfetto per rilassare i muscoli e rigenerarti
+            completamente.
+          </p>
+
+          <p>
+            Se desideri un massaggio che ti faccia sentire rinato, senza
+            forzature o dolore, ma con una sensazione di completo benessere, il
+            massaggio svedese è proprio quello che stai cercando. Prenota subito
+            il tuo massaggio svedese e concediti un momento di pace, relax e
+            rinvigorimento. Ti assicuro che ti sentirai rigenerato e pronto a
+            goderti al meglio il resto della giornata!
+          </p>
+        </div>
+      </section>
+
+      <!-- dettaglio Massaggio Coppettazione -->
+      <section id="massaggio-coppettazione" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio Coppettazione</h2>
+
+          <p>
+            Se stai cercando un trattamento davvero unico e benefico per il tuo
+            corpo, ti consiglio vivamente di provare il nostro massaggio con
+            coppette. Si tratta di una tecnica millenaria che unisce il potere
+            della tradizione orientale con i benefici di un trattamento profondo
+            e rigenerante. Lasciami spiegarti perché questo massaggio è così
+            speciale e perché dovresti assolutamente provarlo!
+          </p>
+
+          <p>
+            <strong>Cos'è il massaggio con coppette?</strong> Il massaggio con
+            coppette è una pratica terapeutica che prevede l’utilizzo di
+            coppette di vetro, silicone o plastica che vengono applicate sulla
+            pelle. Le coppette vengono riscaldate o utilizzano una leggera
+            aspirazione per "aspirare" delicatamente la pelle e i tessuti
+            sottostanti. Questo processo aiuta a stimolare la circolazione
+            sanguigna, a favore re il drenaggio linfatico e a rilassare i
+            muscoli profondi.
+          </p>
+          <p>
+            Se stai cercando un trattamento davvero unico e benefico per il tuo
+            corpo, ti consiglio vivamente di provare il nostro massaggio con
+            coppette. Si tratta di una tecnica millenaria che unisce il potere
+            della tradizione orientale con i benefici di un trattamento profondo
+            e rigenerante. Lasciami spiegarti perché questo massaggio è così
+            speciale e perché dovresti assolutamente provarlo! Cos'è il
+            massaggio con coppette? Il massaggio con coppette è una pratica
+            terapeutica che prevede l’utilizzo di coppette di vetro, silicone o
+            plastica che vengono applicate sulla pelle. Le coppette vengono
+            riscaldate o utilizzano una leggera aspirazione per "aspirare"
+            delicatamente la pelle e i tessuti sottostanti. Questo processo
+            aiuta a stimolare la circolazione sanguigna, a favorire il drenaggio
+            linfatico e a sciogliere le tensioni muscolari. Il trattamento è
+            particolarmente efficace per migliorare la mobilità e alleviare
+            dolori muscolari o articolari. Come funziona? Durante il
+            trattamento, il massaggiatore posiziona le coppette su punti
+            specifici del corpo, creando un effetto di "aspirazione" che stimola
+            la pelle e i muscoli. Le coppette possono essere lasciate ferme per
+            un po’ o fatte scivolare sulla pelle per distribuire l’effetto su
+            aree più ampie del corpo. Questo aiuta a migliorare la circolazione,
+            alleviare la ritenzione idrica e stimolare il sistema linfatico,
+            favorendo anche l’eliminazione delle tossine. L’effetto di
+            “aspirazione” delle coppette può anche ridurre la tensione muscolare
+            e migliorare la flessibilità. Perché provarlo? Il massaggio con
+            coppette è perfetto per chi cerca un trattamento che vada a lavorare
+            in profondità nei muscoli e nelle articolazioni, sciogliendo
+            contratture e tensioni, ma anche per chi desidera un aiuto nel
+            migliorare la circolazione sanguigna e linfatica. Se soffri di
+            dolori muscolari cronici, mal di schiena o tensioni accumulate,
+            questo massaggio ti aiuterà a sentirti più leggero, libero da
+            blocchi e rigenerato. Inoltre, è un trattamento che stimola
+            l'energia del corpo, favorendo il recupero fisico e mentale.
+            Benefici principali: Allevia la tensione muscolare: Le coppette
+            lavorano direttamente sui muscoli, sciogliendo le contratture e
+            alleviando dolori e rigidità. Stimola la circolazione sanguigna e
+            linfatica: Le coppette aumentano il flusso sanguigno e linfatico,
+            migliorando l’ossigenazione dei tessuti e favorendo l’eliminazione
+            delle tossine. Drenaggio e riduzione della ritenzione idrica: Ottimo
+            per chi soffre di gonfiore e accumulo di liquidi. Stimola il
+            recupero muscolare: Ideale dopo allenamenti intensi o attività
+            fisica, il massaggio con coppette accelera il recupero e riduce
+            l’affaticamento muscolare. Effetto rilassante e rigenerante: Non
+            solo per il corpo, ma anche per la mente, il massaggio con coppette
+            dona una sensazione di leggerezza e benessere duraturo. Quando è il
+            momento ideale? Il massaggio con coppette è perfetto in qualsiasi
+            momento in cui senti il bisogno di liberarti dallo stress fisico e
+            mentale. È particolarmente indicato per chi ha accumulato tensione
+            muscolare o soffre di dolori cronici, come mal di schiena o rigidità
+            muscolare. Se hai fatto attività fisica intensa durante il giorno o
+            se hai semplicemente bisogno di un trattamento che vada in
+            profondità nel corpo per stimolare il recupero, questo massaggio è
+            l’ideale. Perché dovresti provarlo? Immagina di essere disteso e di
+            sentire un massaggio che va oltre la superficie della pelle, agendo
+            direttamente sui muscoli e favorendo una sensazione di benessere
+            profondo. Le coppette creano un effetto stimolante che ti farà
+            sentire più energico, mentre allo stesso tempo ti aiuteranno a
+            liberarti delle tensioni accumulate nel corpo. È un trattamento che
+            lavora in modo naturale, favorendo il recupero e migliorando il
+            flusso energetico in tutto il corpo. Se sei pronto a scoprire un
+            trattamento che stimola, rigenera e rilassa, non esitare a prenotare
+            il massaggio con coppette. Sono sicuro che ti sentirai più leggero,
+            rilassato e rinnovato.
+          </p>
+        </div>
+      </section>
+
+      <section id="massaggio-decontratturante" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio decontratturante</h2>
+
+          <p>
+            Se stai cercando un trattamento mirato per sciogliere le tensioni e
+            ridurre il dolore muscolare, il massaggio decontratturante è proprio
+            quello che fa per te. Ti spiego subito perché questo massaggio è
+            così speciale e come ti aiuterà a sentirti meglio! Cos'è il
+            massaggio decontratturante? Il massaggio decontratturante è un
+            trattamento focalizzato sul rilassamento e sulla distensione dei
+            muscoli tesi e contratti. Quando i muscoli accumulano stress o
+            subiscono sovraccarichi, possono svilupparsi delle contratture,
+            ossia dei "noduli" che impediscono il corretto flusso sanguigno e
+            causano dolore e rigidità. Il massaggio decontratturante interviene
+            proprio su queste aree, lavorando in profondità per allentare la
+            tensione e ripristinare la funzionalità muscolare. Come funziona?
+            Durante il trattamento, il massaggiatore applica una pressione
+            mirata e manovre specifiche, come frizioni, impastamenti e
+            stretching, per lavorare sui muscoli contratti. Le manovre possono
+            essere più intense rispetto a quelle di un massaggio rilassante,
+            proprio per affrontare la tensione muscolare in modo efficace.
+            L’obiettivo è quello di ridurre la rigidità, migliorare la
+            circolazione sanguigna e linfatica, e stimolare il recupero dei
+            muscoli. Il trattamento non solo allevia il dolore, ma aumenta anche
+            la flessibilità, migliorando la mobilità generale. Perché provarlo?
+            Immagina di sentirti spesso "bloccato" o con i muscoli rigidi,
+            magari a causa di una postura scorretta, di una giornata intensa o
+            di attività fisica. Il massaggio decontratturante è il trattamento
+            perfetto per liberarti dalla tensione muscolare che ti limita. Non
+            importa se soffri di mal di schiena, dolore al collo o alle spalle,
+            o se hai muscoli indolenziti da stress o allenamenti intensi: questo
+            massaggio ti aiuterà a ritrovare la libertà di movimento e a ridurre
+            significativamente il dolore. Benefici principali: Allevia il dolore
+            muscolare: Le contratture muscolari, che causano dolore e rigidità,
+            vengono trattate con manovre mirate che sciolgono il nodulo e
+            liberano il muscolo. Aumenta la flessibilità: Lavorando sui muscoli,
+            questo massaggio aiuta a migliorare la mobilità e la flessibilità
+            generale del corpo. Migliora la circolazione sanguigna: Stimola il
+            flusso sanguigno e linfatico, facilitando il recupero muscolare e
+            accelerando l’eliminazione delle tossine. Riduce lo stress e la
+            tensione: Non solo allevia il dolore, ma offre anche un senso di
+            rilassamento profondo, combattendo lo stress fisico e mentale.
+            Ideale dopo attività fisica o postura scorretta: Se hai fatto sport,
+            sollevato pesi o mantenuto posizioni scorrette per lungo tempo,
+            questo massaggio aiuta a ridurre il dolore e la fatica. Quando è il
+            momento ideale? Il massaggio decontratturante è perfetto se hai
+            accumulato tensioni o dolori muscolari, che siano causati da stress,
+            attività fisica o posture scorrette. Se ti senti rigido o con dolori
+            persistenti, questo trattamento ti aiuterà a recuperare in modo
+            naturale. È anche un trattamento molto efficace per chi soffre di
+            problemi cronici come mal di schiena, cervicalgia o tensioni
+            muscolari legate a stress o lavori fisici. Perché dovresti provarlo?
+            Immagina di sentirti finalmente libero da quella fastidiosa tensione
+            muscolare che ti impedisce di muoverti con facilità. Il massaggio
+            decontratturante è il trattamento perfetto per liberarti da quelle
+            contratture che ti limitano, facendoti sentire più agile e senza
+            dolore. Ogni manovra sarà fatta appositamente per lavorare in
+            profondità sui tuoi muscoli, liberandoli dalla tensione e favorendo
+            il recupero fisico. Prenota subito il tuo massaggio decontratturante
+            e sentiti pronto a muoverti senza dolore e con maggiore libertà!
+          </p>
+        </div>
+      </section>
+
+      <section id="massaggio-gravidanza" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio gravidanza</h2>
+
+          <p>
+            Se sei in gravidanza, immagina di poterti concedere un momento di
+            puro relax e benessere, pensato appositamente per te e per il tuo
+            corpo in cambiamento. Il massaggio in gravidanza è un trattamento
+            dolce e sicuro che può offrirti numerosi benefici, alleviando il
+            dolore, riducendo lo stress e promuovendo un benessere generale, sia
+            fisico che mentale. Cos'è il massaggio in gravidanza? Il massaggio
+            in gravidanza è un trattamento studiato appositamente per le future
+            mamme, per aiutarle a gestire le problematiche fisiche che possono
+            emergere durante i nove mesi. Le manovre sono delicate e
+            personalizzate, per adattarsi alle esigenze del corpo della donna
+            incinta. Il massaggiatore utilizza oli essenziali e tecniche che
+            favoriscono il rilassamento muscolare, il drenaggio linfatico, e il
+            miglioramento della circolazione, sempre prestando particolare
+            attenzione alla sicurezza della mamma e del bambino. Come funziona?
+            Durante il trattamento, la posizione della donna viene adattata per
+            garantire il massimo comfort, evitando qualsiasi pressione sul
+            pancione. Generalmente, il massaggio si svolge in posizione laterale
+            o seduta, con l’uso di cuscini e supporti per il corpo. Il
+            massaggiatore si concentra su zone critiche, come la schiena, il
+            collo, le gambe e i piedi, che sono particolarmente soggette a
+            tensione durante la gravidanza. Il trattamento stimola la
+            circolazione sanguigna, aiuta a ridurre il gonfiore alle gambe e
+            allevia dolori muscolari e articolari. In più, il massaggio promuove
+            il rilassamento e il benessere psicologico, contribuendo a ridurre
+            lo stress e l’ansia. Perché provarlo? Durante la gravidanza, il
+            corpo subisce numerosi cambiamenti che possono causare fastidi e
+            stress: la pancia che cresce, la postura che cambia, la ritenzione
+            idrica, il dolore alla schiena e alle gambe... Il massaggio in
+            gravidanza è un’ottima soluzione per alleviare questi fastidi. È
+            un’opportunità per prenderti cura di te stessa in un momento così
+            speciale della tua vita, promuovendo il benessere sia del corpo che
+            della mente. Benefici principali: Allevia dolori muscolari e
+            articolari: Il massaggio aiuta a ridurre il dolore alla schiena, al
+            collo e alle gambe, aree che spesso diventano tese a causa dei
+            cambiamenti fisici della gravidanza. Riduce il gonfiore e la
+            ritenzione idrica: Stimolando la circolazione linfatica, il
+            massaggio favorisce il drenaggio dei liquidi in eccesso, riducendo
+            il gonfiore, soprattutto nelle gambe e nei piedi. Migliora la
+            circolazione sanguigna: Stimola il flusso sanguigno, migliorando
+            l’ossigenazione dei tessuti e alleviando la sensazione di
+            pesantezza. Allevia lo stress e l’ansia: Il massaggio in gravidanza
+            ha un effetto rilassante che aiuta a ridurre lo stress, migliorando
+            l’umore e favorendo un sonno più riposante. Migliora il benessere
+            mentale ed emotivo: La gravidanza può essere un periodo di
+            cambiamenti e emozioni intense. Un massaggio può aiutare a ritrovare
+            una sensazione di serenità e di connessione con il proprio corpo.
+            Quando è il momento ideale? Il massaggio in gravidanza è
+            particolarmente utile a partire dal secondo trimestre, quando il
+            corpo ha già iniziato a subire i cambiamenti fisici più
+            significativi. È ideale per le mamme che soffrono di dolori alla
+            schiena, gambe pesanti, gonfiore o stress. Può essere eseguito anche
+            più volte durante la gravidanza, con effetti positivi su tutto il
+            periodo. Perché dovresti provarlo? Immagina di essere completamente
+            rilassata, in un ambiente sereno e sicuro, mentre un massaggio
+            delicato e mirato aiuta a sciogliere la tensione e a lenire i
+            fastidi fisici. Il massaggio in gravidanza è un momento speciale
+            dedicato a te, un'occasione per sentirti coccolata e per prenderti
+            cura del tuo corpo in modo dolce e sicuro. Inoltre, è un ottimo modo
+            per prepararti psicologicamente e fisicamente all’arrivo del tuo
+            bambino, aiutandoti a mantenere un equilibrio durante questi mesi
+            così unici e emozionanti. Prenota subito il tuo massaggio in
+            gravidanza e concediti un momento di benessere, relax e
+            tranquillità. Sarà un’esperienza che ti rigenererà e ti aiuterà a
+            vivere al meglio questa fase della tua vita.
+          </p>
+        </div>
+      </section>
+      <section id="massaggio-linfodrenante" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio linfodrenante</h2>
+          <p>
+            Se stai cercando un modo per sentirti più leggero, migliorare la
+            circolazione e ridurre il gonfiore, ti consiglio vivamente di
+            provare il nostro massaggio linfodrenante. Questo trattamento è una
+            vera e propria coccola per il corpo e ti aiuterà a sentirti
+            rinnovato, come se avessi eliminato tutte le tossine accumulate.
+            Lasciami spiegarti in che cosa consiste e perché è perfetto per te!
+            Cos'è il massaggio linfodrenante? Il massaggio linfodrenante è una
+            tecnica speciale progettata per stimolare il sistema linfatico, il
+            quale è responsabile della rimozione delle tossine e dei rifiuti
+            metabolici dal corpo. La linfa, il fluido che scorre nei vasi
+            linfatici, è fondamentale per mantenere il sistema immunitario
+            attivo e per eliminare i liquidi in eccesso. A volte, a causa di
+            stress, dieta scorretta, o semplicemente della vita sedentaria, il
+            sistema linfatico può avere delle difficoltà a funzionare in modo
+            ottimale, e il corpo può accumulare liquidi o tossine. Il massaggio
+            linfodrenante aiuta a riattivare e stimolare il flusso della linfa,
+            promuovendo una migliore salute e benessere. Come funziona? Durante
+            il massaggio, il terapista utilizza manovre leggere e ritmiche che
+            vengono eseguite in sequenza, favorendo il flusso linfatico in modo
+            dolce e profondo. Si parte da zone strategiche come l'addome, le
+            gambe, le braccia e il collo, dove la linfa può accumularsi più
+            facilmente, e si eseguono movimenti che aiutano a spingere la linfa
+            verso i punti di drenaggio, come le ascelle e l'inguine, dove sono
+            presenti i linfonodi. L'effetto complessivo è una sensazione di
+            leggerezza e benessere, con il corpo che sembra rinvigorito, meno
+            gonfio e più tonico. Perché provarlo? Il massaggio linfodrenante è
+            perfetto se soffri di gonfiore, ritenzione idrica, cellulite o se
+            semplicemente vuoi "disintossicare" il corpo. È anche ideale se hai
+            fatto viaggi lunghi o se hai una vita sedentaria, che spesso porta
+            ad accumulare liquidi nelle gambe e nei piedi. Inoltre, è un
+            trattamento molto rilassante, che stimola anche il sistema
+            immunitario, aiutando il corpo a difendersi meglio dalle infezioni e
+            a mantenere un buon equilibrio. Benefici principali: Riduce il
+            gonfiore e la ritenzione idrica: Stimola il flusso linfatico e
+            facilita l’eliminazione dei liquidi in eccesso, facendo sentire le
+            gambe e il corpo più leggeri. Allevia la cellulite: Questo massaggio
+            aiuta a rompere le cellule di grasso localizzate e migliora
+            l’aspetto della pelle, rendendola più liscia e tonica. Stimola il
+            sistema immunitario: Attivando la circolazione linfatica, il
+            trattamento aiuta anche a rinforzare le difese naturali
+            dell'organismo. Disintossica il corpo: Elimina le tossine e le
+            sostanze di scarto accumulate, contribuendo al rinnovamento e al
+            benessere generale. Migliora la circolazione: Aiuta a stimolare il
+            flusso sanguigno, riducendo la pesantezza e il dolore alle gambe,
+            particolarmente utile per chi soffre di problemi circolatori. Quando
+            è il momento ideale? Il massaggio linfodrenante è perfetto per chi
+            soffre di gonfiore, stanchezza alle gambe, cellulite o ritenzione
+            idrica. È anche un ottimo trattamento per le persone che vogliono
+            favorire il drenaggio e la disintossicazione del corpo, magari dopo
+            un lungo viaggio o un periodo di alimentazione scorretta. Inoltre,
+            se stai cercando un trattamento rilassante che abbia anche un
+            effetto positivo sulla salute generale, il massaggio linfodrenante è
+            sicuramente un’opzione che vale la pena provare. Perché dovresti
+            provarlo? Immagina di sentirti finalmente leggera e piena di
+            energia, come se il tuo corpo fosse stato "detossinato" e rinnovato.
+            Dopo il massaggio linfodrenante, noterai una sensazione di sollievo,
+            una pelle più liscia, meno gonfiore e una circolazione migliorata. È
+            un trattamento che non solo migliora l’aspetto fisico, ma anche il
+            tuo stato d’animo, riducendo lo stress e favorendo un equilibrio
+            naturale nel corpo. Prenota subito il tuo massaggio linfodrenante e
+            scopri il piacere di sentirti più leggera, rigenerata e piena di
+            energia!
+          </p>
+        </div>
+      </section>
+      <section id="massaggio-maori" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio maori</h2>
+          <p>
+            Il massaggio maori, noto anche come "Rongoā Māori", è una pratica
+            tradizionale della cultura maori della Nuova Zelanda, che combina
+            tecniche di massaggio con principi di guarigione olistica. Questo
+            massaggio si basa sull'idea che il benessere fisico, mentale e
+            spirituale siano strettamente interconnessi, e mira a ristabilire
+            l'equilibrio tra questi aspetti attraverso movimenti specifici e
+            l'uso di oli naturali. Durante il trattamento, il massaggiatore
+            utilizza una serie di manovre ritmiche e profonde, che includono
+            impastamenti, pressioni e sfioramenti, per stimolare la circolazione
+            sanguigna, alleviare la tensione muscolare e promuovere il rilassamento
+            profondo. Il massaggio maori è particolarmente efficace per ridurre lo
+            stress, migliorare la flessibilità muscolare e favorire un senso di
+            benessere generale. Inoltre, questo trattamento può essere personalizzato
+            in base alle esigenze individuali, concentrandosi su aree specifiche del
+            corpo che necessitano di attenzione. Se stai cercando un'esperienza di
+            massaggio che vada oltre il semplice rilassamento fisico e desideri
+            connetterti con un'antica tradizione di guarigione, il massaggio maori è
+            sicuramente un'opzione da considerare.
+          </p>
+        </div>
+      </section>
+      </section>
+      <section id="massaggio-sedia-ergonomica" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio sedia ergonomica</h2>
+          <p>
+            Il massaggio su sedia ergonomica è una tecnica di massaggio
+            progettata per offrire un sollievo rapido e mirato, ideale per chi
+            ha poco tempo a disposizione o preferisce non sdraiarsi su un lettino
+            da massaggio. Questa tipologia di massaggio si svolge su una sedia
+            appositamente progettata per garantire comfort e supporto alla
+            schiena, al collo e alle spalle, permettendo al massaggiatore di
+            lavorare efficacemente su queste aree critiche. Durante il trattamento,
+            il massaggiatore utilizza una combinazione di tecniche come impastamenti,
+            frizioni e pressioni, concentrandosi sulle tensioni muscolari accumulate
+            a causa di posture scorrette, stress o attività ripetitive. Il massaggio
+            su sedia ergonomica è particolarmente indicato per alleviare dolori
+            muscolari, migliorare la circolazione sanguigna e ridurre lo stress,
+            offrendo un'esperienza di benessere in tempi brevi. Inoltre, questa
+            tecnica è molto versatile e può essere eseguita in vari contesti, come
+            uffici, eventi aziendali o spazi pubblici, rendendola accessibile a un
+            ampio pubblico. Se stai cercando un modo efficace per rilassarti e
+            rigenerarti senza dover dedicare troppo tempo, il massaggio su sedia
+            ergonomica è sicuramente una soluzione da provare.
+          </p>
+        </div>
+      </section>
+      <section id="massaggio-sportivo" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio sportivo</h2>
+          <p>
+            Il massaggio sportivo è una tecnica di massaggio specificamente
+            progettata per soddisfare le esigenze degli atleti e delle persone
+            attive. Questo tipo di massaggio si concentra su aree del corpo che
+            sono particolarmente sollecitate durante l'attività fisica, con
+            l'obiettivo di migliorare le prestazioni, prevenire gli infortuni e
+            accelerare il recupero muscolare. Durante il trattamento, il
+            massaggiatore utilizza una combinazione di tecniche come impastamenti,
+            frizioni profonde, stretching e pressioni mirate per lavorare sui
+            muscoli affaticati o contratti. Il massaggio sportivo può essere
+            eseguito prima dell'attività fisica per preparare i muscoli e
+            aumentare la flessibilità, oppure dopo l'allenamento per favorire il
+            recupero e ridurre l'indolenzimento muscolare. Inoltre, questo tipo di
+            massaggio può essere personalizzato in base alle esigenze specifiche
+            dell'atleta, concentrandosi su aree problematiche o su particolari
+            gruppi muscolari. Se sei un atleta o semplicemente una persona attiva
+            che desidera migliorare le proprie prestazioni e prendersi cura del
+            proprio corpo, il massaggio sportivo è sicuramente un trattamento da
+            considerare.
+          </p>
+        </div>
+      </section>
+      <section id="massaggio-thai" class="massaggio-detail">
+        <div class="container">
+          <h2 class="detail-title">Massaggio #massaggio-thai</h2>
+          <p>
+            Il massaggio thai, noto anche come "Nuad Thai", è una pratica
+            tradizionale della Thailandia che combina elementi di yoga, stretching
+            e digitopressione per promuovere il benessere fisico e mentale. Questo
+            tipo di massaggio si basa sull'idea che l'energia vitale del corpo,
+            chiamata "Sen", fluisca attraverso linee specifiche, e mira a
+            liberare eventuali blocchi energetici attraverso una serie di movimenti
+            e tecniche specifiche. Durante il trattamento, il massaggiatore utilizza
+            le mani, i pollici, i gomiti e persino i piedi per eseguire una serie di
+            pressioni, stiramenti e manipolazioni del corpo. Il massaggio thai è
+            particolarmente efficace per migliorare la flessibilità, alleviare la
+            tensione muscolare e stimolare la circolazione sanguigna. Inoltre,
+            questo trattamento offre un profondo senso di rilassamento e può aiutare
+            a ridurre lo stress e l'ansia. Se stai cercando un'esperienza di massaggio
+            che unisca benefici fisici e mentali in un'unica pratica, il massaggio
+            thai è sicuramente un'opzione da provare.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="social" aria-hidden="false">
+        <a href="#" id="instagram-link" class="social__link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="3" width="18" height="18" rx="5" ry="5" fill="currentColor" />
+            <circle cx="12" cy="12" r="3.2" fill="#00000000" stroke="#ffffff" stroke-width="1.2"/>
+            <circle cx="17.5" cy="6.5" r="0.9" fill="#ffffff"/>
+          </svg>
+        </a>
+
+        <a href="#" id="facebook-link" class="social__link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 3h3v4h-3v2h3v4h-3v9h-4v-9H8v-4h3V7a4 4 0 0 1 4-4z" fill="currentColor"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="site-copyright">© 2025</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>

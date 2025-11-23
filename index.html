@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>zerounoPUROEQUILIBRIO</title>
+
+  <!-- styles -->
+  <link rel="stylesheet" href="assets/css/cssColor.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" id="site-logo">zerounoPUROEQUILIBRIO</a>
+
+      <button class="hamburger" id="hamburger" aria-controls="main-nav" aria-expanded="false" aria-label="Apri menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav id="main-nav" class="nav" aria-hidden="true">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="massaggi.html">Massaggi</a></li>
+          <li class="nav__item"><a href="chinesiologia.html">Chinesiologia</a></li>
+          <li class="nav__item"><a href="chiSono.html">Chi sono</a></li>
+          <li class="nav__item"><a href="contatti.html">Eventi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: immagine full-screen tra header e footer -->
+  <section class="hero" role="img" aria-label="Immagine di studio massaggi">
+    <picture>
+      <!-- desktop -->
+      <source media="(min-width:1400px)" srcset="assets/image/principaleDesktop.jpg" type="image/jpeg">
+      <!-- tablet / laptop -->
+      <source media="(min-width:768px)" srcset="assets/image/tablet.jpg" type="image/jpeg">
+      <!-- mobile landscape -->
+      <source media="(orientation:landscape)" srcset="assets/image/principaleMobile.jpg" type="image/jpeg">
+      <!-- fallback / mobile portrait -->
+      <img src="assets/image/principaleDesktop.jpg" alt="Studio massaggi" class="hero__img" decoding="async" loading="eager">
+    </picture>
+
+    <div class="hero__overlay">
+      <!-- spazio per contenuti sovrapposti (titolo / CTA) -->
+    </div>
+  </section>
+
+  <main id="home"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="social" aria-hidden="false">
+        <a href="#" id="instagram-link" class="social__link" aria-label="Instagram">
+          <!-- Instagram SVG semplice -->
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="3" width="18" height="18" rx="5" ry="5" fill="currentColor" />
+            <circle cx="12" cy="12" r="3.2" fill="#00000000" stroke="#ffffff" stroke-width="1.2"/>
+            <circle cx="17.5" cy="6.5" r="0.9" fill="#ffffff"/>
+          </svg>
+        </a>
+
+        <a href="#" id="facebook-link" class="social__link" aria-label="Facebook">
+          <!-- Facebook SVG semplice -->
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 3h3v4h-3v2h3v4h-3v9h-4v-9H8v-4h3V7a4 4 0 0 1 4-4z" fill="currentColor"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="site-copyright">© 2025</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>

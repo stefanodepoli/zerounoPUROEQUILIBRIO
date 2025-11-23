@@ -1,0 +1,7 @@
+:root {
+  /* palette (modifica se necessario) */
+  --color-bg-dark: #424242; /* grigio scuro schiarito del 5% (da #2f2f2f -> #313131) */
+  --color-text-light: #ffffff; /* bianco per le scritte */
+  --color-accent: #f0c987; /* accent opzionale */
+}
+/* ...existing code... */
